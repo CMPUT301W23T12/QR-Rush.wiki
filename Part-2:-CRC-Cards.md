@@ -16,8 +16,8 @@
 | Responsibilities                                                                                  | Collaborators               |
 | ------------------------------------------------------------------------------------------------- | --------------------------- |
 | Have a unique human readable  name | Player |
-| Have a score | Database |
-| Have a rarity |  Profile | 
+| Have a score | Profile |
+| Have a rarity | | 
 | Generate a visualization | 
 | Hash the QR code |
 
