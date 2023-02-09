@@ -34,6 +34,6 @@
 - don't directly merge to the main, ALWAYS create a pull request
 - design before implementing
 - ask professor about any questions and requirements
-
+- TA will let us know when we can start implementing
 
 ## Prepared Questions:
