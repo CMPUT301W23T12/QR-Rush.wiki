@@ -4,12 +4,12 @@
 | ------------------------------------------------------------------------------------------------- | --------------------------- |
 | Scan QR codes and record a photo and geolocation of either location or object | QRCode |
 | View my profile, scores and scanned QR codes              | Leaderboard |
-| Remove my QR codes | Database |
-| Ability to view other players profiles | Social |
-| Ability to comment on my QR codes | Shop | 
+| Remove my QR codes | Social |
+| Ability to view other players profiles | Shop |
+| Ability to comment on my QR codes |  | 
 | Browse QR codes that other players have scanned |
 | Purchase crates from shop | 
-
+| Complete weekly quests and be rewarded upon completion |
 
 ## QRCode
 
@@ -45,4 +45,10 @@
 | Ability to sell crates for points | Player |
 | Changes players points | |  
 
+
+## Quests
+| Responsibilities                                                                                  | Collaborators               |
+| ------------------------------------------------------------------------------------------------- | --------------------------- |
+| Ability to award players with points | Player |
+| Generate new quests weekly | |  
   
