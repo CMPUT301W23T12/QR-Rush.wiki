@@ -16,6 +16,7 @@ Members
 
 Meeting Minutes
 ---------------
+[08-02-2023](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Meeting-Minutes-2023-02-08)
 
 Project Milestones
 ------------------
