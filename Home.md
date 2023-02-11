@@ -24,6 +24,7 @@ Project Milestones
   * Part 1
     * [Team](/CMPUT301W23T12/6ixStacks/blob/main/doc/team.txt)
   * Part 2 
+    * [Product Backlog](https://github.com/orgs/CMPUT301W23T12/projects/1)
     * [CRC-Card](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-2:-CRC-Cards)
     * [UI Mockup / Storyboard Sequence](https://github.com/CMPUT301W23T12/6ixStacks/wiki/UI-Mockups-and-Storyboard-Sequences:)
 
