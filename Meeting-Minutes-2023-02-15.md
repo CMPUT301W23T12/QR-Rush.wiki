@@ -11,6 +11,11 @@
 - [X] Adib
 
 ## Takeaways
+- UUID to generate random ID's (https://github.com/thenativeweb/uuidv4)
+- Flaticon for free icons (https://www.flaticon.com/)
+- One of us should start implementing the UI screen
+- Make sure we add small comments throughout the code to help each other navigate 
+- 
 
 
 ## Prepared Questions:
