@@ -13,10 +13,13 @@
 ## Takeaways
 - One of us should start implementing the UI screen
 - Make sure we add small comments throughout the code to help each other navigate 
-- Business logic - 
+- Business Logic Architecture
+- View Model has a life cycle of its own (main difference is life cycle)
+- View Model will be bind to the screen, not the UI (as long as the screen is up, all the data is up)
+- Plan to have everything by project 3, then we polish from there
 
 ## Ayman
-
+# - Set up integration with UI
 
 ## Mohamed
 - UUID to generate random ID's (https://github.com/thenativeweb/uuidv4)
