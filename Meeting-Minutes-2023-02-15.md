@@ -19,7 +19,7 @@
 - Plan to have everything by project 3, then we polish from there
 
 ## Ayman
-# -- Set up integration with UI
+- Set up integration with UI
 
 ## Mohamed
 - UUID to generate random ID's (https://github.com/thenativeweb/uuidv4)
