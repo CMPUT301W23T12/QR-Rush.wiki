@@ -31,6 +31,7 @@
 
 ## Jimmy
 - Flaticon for free icons (https://www.flaticon.com/)
+- Material UI (https://mui.com/)
 
 ## Adib
 
