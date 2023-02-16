@@ -17,6 +17,7 @@
 - View Model has a life cycle of its own (main difference is life cycle)
 - View Model will be bind to the screen, not the UI (as long as the screen is up, all the data is up)
 - Plan to have everything by project 3, then we polish from there
+- Finish what is required in the requirements then work on the other things we have planned
 
 ## Ayman
 - Set up integration with UI
