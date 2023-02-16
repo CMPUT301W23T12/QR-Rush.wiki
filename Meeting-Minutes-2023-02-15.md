@@ -13,8 +13,10 @@
 ## Takeaways
 - One of us should start implementing the UI screen
 - Make sure we add small comments throughout the code to help each other navigate 
+- Business logic - 
 
 ## Ayman
+
 
 ## Mohamed
 - UUID to generate random ID's (https://github.com/thenativeweb/uuidv4)
@@ -30,5 +32,4 @@
 
 
 ## Prepared Questions:
-- 7 member thing
 - can we start right now
