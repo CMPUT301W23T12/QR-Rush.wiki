@@ -1,4 +1,4 @@
-## FirebaseWrapper API Documentation
+
 
 The FirebaseWrapper is a collection of static methods for interacting with Firebase Firestore. Here's an overview of the available methods:
 
