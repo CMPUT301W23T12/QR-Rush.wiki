@@ -32,3 +32,4 @@ Project Milestones
 
 Misc
 ----
+- [FirebaseWrapper Documentation](https://github.com/CMPUT301W23T12/6ixStacks/wiki/FirebaseWrapper-API-Documentation) 
