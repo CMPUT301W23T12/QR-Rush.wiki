@@ -30,6 +30,7 @@ Project Milestones
     * [CRC-Card](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-2:-CRC-Cards)
     * [UI Mockup / Storyboard Sequence](https://github.com/CMPUT301W23T12/6ixStacks/wiki/UI-Mockups-and-Storyboard-Sequences:)
     * [Waterfall Diagram for Project Backlog](https://github.com/CMPUT301W23T12/6ixStacks/blob/main/doc/waterfall.png)
+    * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-2:-Tool-Use)
 
 Misc
 ----
