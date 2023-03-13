@@ -1,0 +1,1 @@
+The demo for project part 3 was submitted and reviewed by our TA.
