@@ -39,6 +39,7 @@ Project Milestones
     * [UI Mockup / Storyboard Sequence](https://github.com/CMPUT301W23T12/6ixStacks/wiki/UI-Mockups-and-Storyboard-Sequences:) (No Change)
     * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-3:-Tool-Use)
     * [Documentation](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Code-Documentation---Project-Part-3)
+    * [Test Cases](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Test-Cases---Project-Part-3)
 
 Misc
 ----
