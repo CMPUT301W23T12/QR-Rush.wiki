@@ -32,6 +32,12 @@ Project Milestones
     * [UI Mockup / Storyboard Sequence](https://github.com/CMPUT301W23T12/6ixStacks/wiki/UI-Mockups-and-Storyboard-Sequences:)
     * [Waterfall Diagram for Project Backlog](https://github.com/CMPUT301W23T12/6ixStacks/blob/main/doc/waterfall.png)
     * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-2:-Tool-Use)
+  * Part 3 
+    * [Addressing Feedback](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Addressing-Feedback)
+    * [Product Backlog](https://github.com/orgs/CMPUT301W23T12/projects/1)
+    * [UML](https://user-images.githubusercontent.com/96555957/224775012-cd29bf27-8348-4bcc-804d-97f5ce3dc554.png)
+    * [UI Mockup / Storyboard Sequence](https://github.com/CMPUT301W23T12/6ixStacks/wiki/UI-Mockups-and-Storyboard-Sequences:) (No Change)
+    * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-2:-Tool-Use)
 
 Misc
 ----
