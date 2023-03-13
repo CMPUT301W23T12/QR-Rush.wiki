@@ -40,6 +40,7 @@ Project Milestones
     * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-3:-Tool-Use)
     * [Documentation](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Code-Documentation---Project-Part-3)
     * [Test Cases](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Test-Cases---Project-Part-3)
+    * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Sprint-Planning-And-Reviews)
 
 Misc
 ----
