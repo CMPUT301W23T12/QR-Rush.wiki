@@ -38,6 +38,7 @@ Project Milestones
     * [UML](https://user-images.githubusercontent.com/96555957/224775012-cd29bf27-8348-4bcc-804d-97f5ce3dc554.png)
     * [UI Mockup / Storyboard Sequence](https://github.com/CMPUT301W23T12/6ixStacks/wiki/UI-Mockups-and-Storyboard-Sequences:) (No Change)
     * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-3:-Tool-Use)
+    * [Documentation](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Code-Documentation---Project-Part-3)
 
 Misc
 ----
