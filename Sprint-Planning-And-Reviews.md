@@ -1,0 +1,1 @@
+In addition to our meetings with our TA, we have been having our own weekly meetings to coordinate work and ensure everything is done on time. It is at these meeting where we plan and distribute the work for the following week.
