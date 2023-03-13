@@ -1,0 +1,1 @@
+All the code and UI has proper tests which were passing on our computers. The latest commit on main should include all that at the time of submission.
