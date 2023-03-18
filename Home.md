@@ -33,6 +33,7 @@ Project Milestones
     * [Waterfall Diagram for Project Backlog](https://github.com/CMPUT301W23T12/6ixStacks/blob/main/doc/waterfall.png)
     * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-2:-Tool-Use)
   * Part 3 
+    * The SHA of the commit used to submit project part 3 is 81653719455401bdec8a5e2355f16322ee0213b0.
     * [Addressing Feedback](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Addressing-Feedback)
     * [Product Backlog](https://github.com/orgs/CMPUT301W23T12/projects/1)
     * [UML](https://user-images.githubusercontent.com/96555957/224775012-cd29bf27-8348-4bcc-804d-97f5ce3dc554.png)
