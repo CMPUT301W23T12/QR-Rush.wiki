@@ -1,0 +1,1 @@
+Everything is documented in javadocs inside the code, aside from things like `onCreate` callbacks and others like it.
