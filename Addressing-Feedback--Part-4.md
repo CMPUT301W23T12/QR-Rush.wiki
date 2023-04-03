@@ -1,0 +1,1 @@
+As suggested by the TA, we incorporated more effort into the UI and tried to add more tests.
