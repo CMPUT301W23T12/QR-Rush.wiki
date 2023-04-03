@@ -45,6 +45,16 @@ Project Milestones
     * [Test Cases](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Test-Cases---Project-Part-3)
     * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Sprint-Planning-And-Reviews)
     * [Demonstration](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Demonstration-Project-Part-3)
+  * Part 4
+    * [Addressing Feedback](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Addressing-Feedback)
+    * [Product Backlog](https://github.com/orgs/CMPUT301W23T12/projects/1)
+    * [UML](https://raw.githubusercontent.com/CMPUT301W23T12/6ixStacks/main/doc/projectp4UML.png)
+    * [UI Mockup / Storyboard Sequence](https://github.com/CMPUT301W23T12/6ixStacks/wiki/UI-Mockups-and-Storyboard-Sequences:) (No Change)
+    * [Tool Use](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Part-4:-Tool-Use)
+    * [Documentation](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Code-Documentation---Project-Part-4)
+    * [Test Cases](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Test-Cases---Project-Part-4)
+    * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Sprint-Planning-And-Reviews)
+    * [Demonstration](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Demonstration-Project-Part-4)
 
 Misc
 ----
