@@ -46,7 +46,7 @@ Project Milestones
     * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Sprint-Planning-And-Reviews)
     * [Demonstration](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Demonstration-Project-Part-3)
   * Part 4
-    * The SHA of the commit used to submit project part 4 is e00e1026969cbeb08f7899654af5fbc5b94f830c.
+    * The SHA of the commit used to submit project part 4 is `ca336ada34b33812b6c4283f40ade8f43c7c63bc`.
     * [Addressing Feedback](https://github.com/CMPUT301W23T12/6ixStacks/wiki/Addressing-Feedback--Part-4)
     * [Product Backlog](https://github.com/orgs/CMPUT301W23T12/projects/1)
     * [UML](https://raw.githubusercontent.com/CMPUT301W23T12/6ixStacks/main/doc/projectp4UML.png)
